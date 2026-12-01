@@ -1,0 +1,17 @@
+1. GIỜ LÀM VIỆC VÀ CHẤM CÔNG
+1.1. Thời gian làm việc tiêu chuẩn
+Nhân viên làm việc theo giờ hành chính từ thứ Hai đến thứ Sáu, bắt đầu lúc 8:30 và
+kết thúc lúc 17:30, với 1 giờ nghỉ trưa từ 12:00 đến 13:00. Tổng thời gian làm việc
+là 40 giờ/tuần. Một số bộ phận có thể áp dụng giờ làm việc linh hoạt theo thỏa
+thuận với quản lý trực tiếp, miễn là đảm bảo đủ 8 giờ làm việc mỗi ngày và có mặt
+trong khung giờ cốt lõi (core hours) từ 10:00 đến 15:00.
+1.2. Chấm công
+Toàn bộ nhân viên bắt buộc chấm công bằng ứng dụng nội bộ HRTime vào đầu và
+cuối mỗi ca làm việc. Trường hợp quên chấm công, nhân viên cần gửi yêu cầu điều
+chỉnh công cho quản lý trực tiếp phê duyệt trong vòng 3 ngày làm việc. Đi trễ quá
+15 phút không có lý do chính đáng sẽ được ghi nhận là vi phạm và tính vào đánh
+giá chuyên cần cuối quý.
+1.3. Làm thêm giờ (Overtime)
+Làm thêm giờ phải được đăng ký trước và được quản lý phê duyệt qua hệ thống.
+Mức chi trả làm thêm giờ được tính theo quy định của Bộ luật Lao động hiện hành:
+150% vào ngày thường, 200% vào ngày nghỉ hàng tuần, và 300% vào ngày lễ, Tết

@@ -1,0 +1,36 @@
+{
+  "name": "4.langchain",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@langchain/classic": "^1.0.43",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.2.8",
+    "@langchain/google": "^0.2.3",
+    "@langchain/langgraph": "^1.4.10",
+    "@langchain/langgraph-checkpoint-redis": "^1.0.10",
+    "@langchain/langgraph-checkpoint-sqlite": "^1.0.3",
+    "@langchain/openai": "^1.5.8",
+    "@langchain/tavily": "^1.2.0",
+    "@upstash/redis": "^1.38.2",
+    "chromadb": "^3.5.0",
+    "dotenv": "^16.6.1",
+    "i": "^0.3.7",
+    "npm": "^11.19.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.4.3"
+  }
+}
