@@ -122,6 +122,21 @@ const handle = (msg) => {
         case 'tools/call': {
             const { name, arguments: args = {} } = params;
 
+            if (name === 'dem_don_hang') {
+                return ok(
+                    id,
+                    {
+                        content: [
+                            {
+                                type: 'text',
+                                text: `Có ${Object.keys(ORDER_LIST).length} đơn hàng`
+                            }
+                        ],
+                        isError: false
+                    }
+                )
+            }
+
             if (name === 'tra_cuu_don_hang') {
                 const order = ORDER_LIST[args.ma_don];
                 if (!order) {

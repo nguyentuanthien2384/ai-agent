@@ -1,8 +1,11 @@
 import fs from "fs";
+import path from "path";
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import { createServer } from "./server.js";
 
-fs.appendFileSync(import.meta.dirname + '/logs/mcp-spawn.log', `${new Date().toISOString()}\n`)
+const logFile = path.join(import.meta.dirname, 'logs', 'mcp-spawn.log');
+fs.mkdirSync(path.dirname(logFile), { recursive: true });
+fs.appendFileSync(logFile, `${new Date().toISOString()}\n`);
 
 void serveStdio(createServer);
 

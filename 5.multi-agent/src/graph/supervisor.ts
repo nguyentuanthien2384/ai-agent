@@ -29,7 +29,7 @@ export const supervisorNode = async (state: typeof GlobalState.State) => {
 
     const systemPrompt = `Bạn là quản lý điều phối của phòng. Nhiệm vụ lớn là: ${state.task}
     Nội quy điều phối dự án:
-    1. Nếu chưa có dữ liệu nghiên cứu (researchData trống) -> Yêu cầu 'reseacher'
+    1. Nếu chưa có dữ liệu nghiên cứu (researchData trống) -> Yêu cầu 'researcher'
     2. Nếu đã có dữ liệu nhưng chưa có bài viết (draftContent trống) -> Yêu cầu 'writer'
     3. Nếu đã có bài viết thô, thiếu cấu trúc Markdown hoặc chưa có biểu tượng trực quan -> Yêu cầu 'editor' sửa đổi
     4. Nếu bài viết đạt chuẩn nhưng chưa có code minh họa (sourceCode trống) -> Yêu cầu 'coder'

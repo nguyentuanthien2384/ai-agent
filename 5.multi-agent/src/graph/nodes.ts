@@ -89,9 +89,10 @@ export const mailerNode = async (state: typeof GlobalState.State) => {
     if (response.tool_calls && response.tool_calls.length) {
         const firstCall = response.tool_calls?.[0];
         if (!firstCall) {
-            return;
+            return {};
         }
-        result = await sendMailTool.invoke(firstCall) as unknown as string;
+        const toolResult = await sendMailTool.invoke(firstCall);
+        result = typeof toolResult === 'string' ? toolResult : String(toolResult.content);
     }
     return {
         emailStatus: result,

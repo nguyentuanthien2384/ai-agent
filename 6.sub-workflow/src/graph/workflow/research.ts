@@ -5,7 +5,10 @@ import { Annotation, END, START, StateGraph } from "@langchain/langgraph"
 const ResearchState = Annotation.Root({
     task: Annotation<string>(),
     researchData: Annotation<string>(),
-    messages: Annotation<BaseMessage>()
+    messages: Annotation<BaseMessage[]>({
+        reducer: (oldMessages, newMessages) => oldMessages.concat(newMessages),
+        default: () => []
+    })
 })
 const fetchDataNode = async () => {
     console.log(`[Sub-Flow Research]: Đang lấy dữ liệu....`);

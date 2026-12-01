@@ -5,7 +5,10 @@ import { BaseMessage, HumanMessage, SystemMessage } from "@langchain/core/messag
 const ContentState = Annotation.Root({
     researchData: Annotation<string>(),
     draftContent: Annotation<string>(),
-    messages: Annotation<BaseMessage>()
+    messages: Annotation<BaseMessage[]>({
+        reducer: (oldMessages, newMessages) => oldMessages.concat(newMessages),
+        default: () => []
+    })
 })
 
 const model = new ChatGoogle({
