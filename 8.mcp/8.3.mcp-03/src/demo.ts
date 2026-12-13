@@ -108,17 +108,17 @@ console.log(`era`, client.getProtocolEra());
 //     console.log(error);
 // }
 
-const { prompts } = await client.listPrompts();
-console.log(prompts);
+// const { prompts } = await client.listPrompts();
+// console.log(prompts);
 
-const prompt = await client.getPrompt({
-    name: 'explain_order_status',
-    arguments: {
-        orderId: 'DH123',
-        tone: 'friendly'
-    }
-});
-console.log(prompt.messages[0]);
+// const prompt = await client.getPrompt({
+//     name: 'explain_order_status',
+//     arguments: {
+//         orderId: 'DH123',
+//         tone: 'friendly'
+//     }
+// });
+// console.log(prompt.messages[0]);
 
 await client.close();
 await handler.close();

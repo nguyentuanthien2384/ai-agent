@@ -19,6 +19,7 @@ const server = createHttpServer((req, res) => {
     if (!validateHost(req, res) || !validateOrigin(req, res)) {
         return;
     }
+    console.log(req.headers);
     void nodeHandler(req as NodeIncomingMessageLike, res);
 });
 

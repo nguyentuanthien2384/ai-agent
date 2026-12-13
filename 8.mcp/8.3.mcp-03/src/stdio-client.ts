@@ -9,12 +9,12 @@ const transport = new StdioClientTransport({
 
 const client = new Client({ name: 'stdio-demo', version: '1.0.0' }, {
     versionNegotiation: {
-        mode: 'auto'
+        mode: 'legacy'
     }
 });
 
 await client.connect(transport);
-console.log(`Era:`, client.getProtocolEra());
+// console.log(`Era:`, client.getProtocolEra());
 
 const { tools } = await client.listTools();
 
